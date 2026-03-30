@@ -1,8 +1,8 @@
-# 🌸 Sukoon - Mental Health Wellness Platform
+# �🇲 Z-MIND - Zambia National Digital Mental Health & Wellbeing Ecosystem
 
 ## 🌟 Overview
 
-Sukoon is a mental wellness platform offering AI support, self-assessments, therapy access, and resources for managing anxiety, depression, and more. It creates a personalized, supportive space for users to explore and improve their mental health.
+Z-MIND is a national digital mental health and wellbeing platform designed for Zambia, integrating AI triage, anonymous screening, tele-counseling, youth digital wellbeing, family resilience, and a policy observatory for data-driven interventions. Built in alignment with the Zambian Cybersecurity Initiative Foundation aesthetic and governance principles.
 
 
 ## 🎥 Demo Video (click to play)

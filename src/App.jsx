@@ -7,10 +7,12 @@ function App() {
   return (
     <>
     <ScrollToTop/>
-    <div className="">
-    <Navbar/>
-    <Outlet/>
-    <Footer/>
+    <div className="theme-clue min-h-screen">
+      <Navbar/>
+      <div className="theme-white">
+        <Outlet/>
+      </div>
+      <Footer/>
     </div>
     </>
   )

@@ -30,9 +30,9 @@ const Navbar = () => {
   return (
     <nav className="top-0 bg-[#122620] p-4 flex justify-between items-center shadow-shd">
       <img
-        src="/logo.png"
-        alt=""
-        className="scale-[.6] -ml-20 -my-6 cursor-pointer"
+        src="/zcsif_official_logo.png"
+        alt="ZCSIF official logo"
+        className="w-32 h-auto cursor-pointer"
         onClick={() => navigate('/')}
       />
 
@@ -54,16 +54,22 @@ const Navbar = () => {
                 <Link to="/about-us">About Us</Link>
               </li> */}
               <li className="pl-3 py-1 text-base hover:bg-gray-200">
-                <Link to="/dream-analyzer">Dream Analyzer</Link>
+                <Link to="/ai-triage">AI Triage</Link>
               </li>
               <li className="pl-3 py-1 text-base hover:bg-gray-200">
-                <Link to="/digital-detox">Digital Detox</Link>
+                <Link to="/self-assessment">Self-Assessment</Link>
               </li>
               <li className="pl-3 py-1 text-base hover:bg-gray-200">
-                <Link to="/audio-video-therapy">Audio/Video Therapy</Link>
+                <Link to="/tele-counseling">Tele-Counseling</Link>
               </li>
               <li className="pl-3 py-1 text-base hover:bg-gray-200">
-                <Link to="/talk-with-ai">Youth Corner</Link>
+                <Link to="/youth-wellbeing">Youth Wellbeing</Link>
+              </li>
+              <li className="pl-3 py-1 text-base hover:bg-gray-200">
+                <Link to="/family-resilience">Family Resilience</Link>
+              </li>
+              <li className="pl-3 py-1 text-base hover:bg-gray-200">
+                <Link to="/data-observatory">Data Observatory</Link>
               </li>
             </ul>
           )}
@@ -92,25 +98,25 @@ const Navbar = () => {
               className="dropdown-content menu bg-base-100 rounded-box w-44 shadow"
             >
               <li className="-ml-3">
-                <Link to="/dream-analyzer">Dream Analyzer</Link>
+                <Link to="/ai-triage">AI Triage</Link>
               </li>
               <li className="-ml-3">
-                <Link to="/digital-detox">Digital Detox</Link>
+                <Link to="/self-assessment">Self-Assessment</Link>
               </li>
               <li className="-ml-3">
-                <Link to="/audio-video-therapy">Audio/Video Therapy</Link>
+                <Link to="/tele-counseling">Tele-Counseling</Link>
               </li>
               <li className="-ml-3">
-                <Link to="/talk-with-ai">Youth Corner</Link>
+                <Link to="/youth-wellbeing">Youth Wellbeing</Link>
+              </li>
+              <li className="-ml-3">
+                <Link to="/family-resilience">Family Resilience</Link>
+              </li>
+              <li className="-ml-3">
+                <Link to="/data-observatory">Data Observatory</Link>
               </li>
             </ul>
           </div>
-          <a
-            href="/blogs"
-            className="text-white text-2xl hover:underline p-5"
-          >
-            Blogs & Stories
-          </a>
         </div>
       </div>
     </nav>

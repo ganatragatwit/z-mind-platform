@@ -1,27 +1,16 @@
-import React , {useEffect} from 'react'
-import Context from '../components/Talk/Context'
-import Steps from '../components/Talk/Steps'
-import AI from '../components/Talk/AI'
-import Lenis from '@studio-freight/lenis';
+﻿import { Link } from 'react-router-dom';
+
 function Talk() {
-  useEffect(() => {
-    const lenis = new Lenis();
-
-    function raf(time) {
-        lenis.raf(time);
-        requestAnimationFrame(raf);
-    }
-
-    requestAnimationFrame(raf);
-}, []);
-
   return (
-    <div className='bg-[#C7C2D9] pt-28'>
-        <Context/>
-        <Steps/>
-        <AI/>
+    <div className="p-8 sm:p-16 theme-white min-h-screen">
+      <h1 className="text-3xl sm:text-4xl font-bold text-[#0f4fa8]">Family Resilience Hub</h1>
+      <p className="mt-3 text-[#123f71]">Support for separation recovery, co-parenting and child trauma support.
+      </p>
+      <div className="mt-6">
+        <Link to="/family-resilience" className="inline-block px-5 py-2 bg-[#0f4fa8] text-white rounded-lg">Go to Family Resilience</Link>
+      </div>
     </div>
-  )
+  );
 }
 
-export default Talk
+export default Talk;

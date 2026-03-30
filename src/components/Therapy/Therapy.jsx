@@ -3,43 +3,12 @@ import { Link } from 'react-router-dom';
 
 function Therapy() {
     return (
-        <div className="top-0 left-0 bg-[#1d2129] p-6">
-            <div className="flex flex-col lg:flex-row justify-center items-center">
-                <img 
-                    src="/Therapy/i2.svg" 
-                    alt="img" 
-                    className="p-10 pr-0 lg:pr-32 lg:block hidden"
-                />
-                <div className="pt-5 lg:pt-10 font-rocaThin text-4xl lg:text-6xl text-white text-center">
-                    Try Our Audio
-                    <div className="mt-5"> & Video Therapy</div>
-                </div>
-                <img 
-                    src="/Therapy/i4.svg" 
-                    alt="img" 
-                    className="pl-0 lg:pl-20 lg:block hidden"
-                />
-            </div>
-
-            <div className="flex flex-col lg:flex-row justify-center items-center mt-8 lg:mt-0">
-                <img 
-                    src="/Therapy/i3.svg" 
-                    alt="img" 
-                    className="p-10 pr-0 lg:pr-20 lg:block hidden"
-                />
-                <div className="px-10 lg:px-20 lg:pr-44 text-center lg:text-left">
-                    <Link to='/audio-video-therapy'>
-                        <button className="w-full lg:w-auto px-8 py-4 mb-8 text-2xl lg:text-3xl border-2 border-white text-white rounded-full hover:bg-[#cacfcc] hover:text-black transition duration-300">
-                            Try Now
-                        </button>
-                    </Link>
-                </div>
-                <img 
-                    src="/Therapy/i1.svg" 
-                    alt="img" 
-                    className="lg:block hidden"
-                />
-            </div>
+        <div className="bg-white py-24 px-4 text-center">
+            <h2 className="text-4xl sm:text-5xl font-bold text-[#0f4fa8]">Try Our Audio & Video Therapy</h2>
+            <p className="mt-4 text-lg sm:text-xl text-[#264f93] max-w-3xl mx-auto">Experience clinically designed audio sessions and guided techniques with no embedded videos or images.</p>
+            <Link to='/audio-video-therapy'>
+                <button className="mt-8 px-10 py-3 text-xl border-2 border-[#0f4fa8] text-[#0f4fa8] rounded-full bg-white hover:bg-[#edf5ff] transition">Try Now</button>
+            </Link>
         </div>
     );
 }

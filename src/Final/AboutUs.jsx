@@ -1,74 +1,57 @@
-import { style } from 'motion';
-import React from 'react';
-
-const AboutUs = () => {
+﻿const AboutUs = () => {
   return (
-    <div className="flex flex-col lg:flex-row bg-white min-h-screen">
-      <div className="flex-1 flex flex-col justify-center items-start px-4 lg:px-10 py-8 lg:py-0">
-        <div className='text-center lg:text-end lg:ml-52  w-full lg:w-auto'>
-          <div className="text-6xl lg:text-8xl font-bold font-hanoble">ABOUT</div>
-          <div className="mt-3 text-6xl lg:text-8xl font-light mb-8 font-Bspring">US</div>
+    <div className='theme-white min-h-screen p-6 lg:p-14'>
+      <div className='max-w-6xl mx-auto space-y-8'>
+        <div className='text-center'>
+          <p className='text-sm uppercase tracking-widest text-[#f2b819] font-semibold'>Zambia Cybersecurity Initiative Foundation</p>
+          <h1 className='text-4xl lg:text-6xl font-black mt-2'>Z-MIND: National Digital Mental Health & Wellbeing Ecosystem</h1>
+          <p className='mt-4 text-lg text-[#d5e7ec]'>Integrating AI triage, anonymous screening, tele-counseling, youth protection and policy observatory for Zambia&apos;s nationwide mental health resilience.</p>
         </div>
-        <p className="text-base lg:text-lg text-center lg:text-left">
-          Welcome to Sukoon! We're Ayesha, Anamika, Pranitdeep, and Anusha - four UG CS students who started this platform with a simple belief: everyone deserves access to mental health support, no matter their age or walk of life. Our journey began with our own experiences navigating the challenges of student life, but it's grown into something much bigger.
+        <div className='grid gap-4 lg:grid-cols-2'>
+          <div className='rounded-xl border border-[#0d6552] bg-[#0c2f3d] p-6'>
+            <h2 className='text-2xl font-bold text-[#f9d22d]'>Strategic Pillars</h2>
+            <ul className='mt-3 list-disc list-inside space-y-2 text-[#c5e2ec]'>
+              <li>AI emotional wellness chatbot + local language support</li>
+              <li>Anonymous mental health screening & case tracking</li>
+              <li>Tele-counseling, USSD, WhatsApp chatbot, toll-free access</li>
+              <li>Youth digital wellbeing & school integration</li>
+              <li>Divorce/family resilience & workplace wellness modules</li>
+              <li>National Mental Health Data Observatory for evidence-based policy</li>
+            </ul>
+          </div>
+          <div className='rounded-xl border border-[#4a8e92] bg-[#0f3440] p-6'>
+            <h2 className='text-2xl font-bold text-[#f9d22d]'>National Impact</h2>
+            <p className='mt-3 text-[#c9e7ee]'>500,000+ beneficiaries in 3 years, including underserved rural communities, through multi-channel inclusion (mobile, web, USSD, WhatsApp, toll-free).</p>
+            <p className='mt-3 text-[#c9e7ee]'>Focus areas: stigma reduction, early detection, family resilience, youth protection, economic stress mitigation, and policy dashboards.</p>
+          </div>
+        </div>
 
-        </p>
-        <br />
-        <p className="text-base lg:text-lg text-center lg:text-left">
+        <div className='bg-[#092a33] border border-[#1f8b69] rounded-xl p-6 text-[#cfe5ed]'>
+          <h2 className='text-2xl font-bold text-[#f9d22d]'>How We Show Zambian Cybersecurity Aesthetics</h2>
+          <ul className='mt-3 list-disc list-inside space-y-2'>
+            <li>Dark teal and green palette inspired by Zambian flag and cybersecurity branding</li>
+            <li>Bold, modern typography and high-contrast UI for accessibility</li>
+            <li>Clear data-driven layouts, trust-focused sections, and governance emphasis</li>
+          </ul>
+        </div>
 
-          As we've moved through our academic careers, we've not only faced our own mental health challenges but also witnessed close friends and family members struggle silently. We've seen brilliant minds cage themselves, afraid to seek help due to stigma or lack of resources. These experiences opened our eyes to a universal truth: mental health affects us all, regardless of age, background, or profession.
-        </p>
-        <br />
-        {/* <p className="text-base lg:text-lg text-center lg:text-left pb-10">
-        Sukoon, Hindi for 'peace', is our answer to universal mental health needs. We've built a sanctuary for all, breaking barriers to well-being. Our edge? AI-driven activities that personalize and uplift. We're creating a world where seeking help is strength and mental health is openly discussed. Join us in making mental wellness a priority for everyone.
+        <div className='grid gap-4 lg:grid-cols-2'>
+          <div className='rounded-xl bg-[#053041] border border-[#1d6f82] p-6'>
+            <h3 className='text-xl font-semibold text-[#f9d22d]'>Implementation Roadmap</h3>
+            <p className='mt-2 text-[#c5e8f0]'>Phase 1: design, partnership, pilot in Lusaka/Copperbelt. Phase 2: national scale, schools, telecom zero-rating, awareness. Phase 3: observatory scaling, regional SADC expansion.</p>
+          </div>
+          <div className='rounded-xl bg-[#053041] border border-[#1d6f82] p-6'>
+            <h3 className='text-xl font-semibold text-[#f9d22d]'>Key Metrics</h3>
+            <p className='mt-2 text-[#c5e8f0]'>Users onboarded, screenings completed, referral rates, reduction in crisis incidents, youth digital harm reports, coverage across provinces.</p>
+          </div>
+        </div>
 
-        </p> */}
-      </div>
-
-      <img src="/AboutUs/BLine.svg" alt="line" className='hidden lg:block mr-5' />
-
-      <div className='flex flex-col lg:flex-row justify-center items-center lg:items-start lg:space-x-4 mt-8 lg:mt-0'>
-        <TeamMember1 bgColor="bg-yellow-500" />
-        <TeamMember2 bgColor="bg-red-500" />
+        <div className='text-center text-sm text-[#9cc8d4]'>
+          <span className='font-semibold'>Z-MIND</span> is a national resilience architecture for Zambia. This platform bridges mental health, family support, youth protection, digital safety, and policy intelligence in one cohesive ecosystem.
+        </div>
       </div>
     </div>
   );
-};
-
-const TeamMember1 = ({ bgColor }) => (
-  <div className='flex flex-col space-y-0 lg:space-y-0'>
-    <TeamMember bgColor={bgColor} name="ANAMIKA AGGARWAL" position="Frontend Developer" index='1' />
-    <TeamMember bgColor={bgColor} name="ANUSHA TOMAR" position="AI ML Developer  " index='2' />
-
-  </div>
-);
-
-const TeamMember2 = ({ bgColor }) => (
-  <div className='flex flex-col space-y-0 justify-start lg:space-y-0'>
-    <TeamMember bgColor={bgColor} name="AYESHA" position="UI UX Designer" index='3' />
-    <TeamMember bgColor={bgColor} name="PRANITDEEP SINGH" position="Backend Developer" index='4' />
-
-  </div>
-);
-
-const TeamMember = ({ bgColor, name, position, index }) => {
-  const style3 = (index == 1) ? 'border-t-4,sm:border-t-0' : '';
-  const style1 = (index == 1 || index == 2) ? 'hidden' : 'block';
-  const style2 = (index == 3 || index == 4) ? 'md:block hidden' : '';
-  return (
-    <>
-      <div className=' flex  overflow-hidden lg:flex-row items-center lg:items-start'>
-        <img src="/AboutUs/w1.svg" alt="team member" className={` ${style1}  md:hidden block ${bgColor} h-[250px] lg:h-[319px] border-black border-x-4 border-b-4  lg:w-auto`} />
-        <div className='mb-4 lg:mb-0 lg:mr-3 lg:mt-6 text-center lg:text-left'>
-          <img src="/AboutUs/LinkedIn.svg" alt="linkedin" className='cursor-pointer mx-auto lg:mx-0' />
-          <div className='py-2 font-medium'>{name}</div>
-          <img src="/AboutUs/SLine.svg" alt="l" className='mx-auto lg:mx-0' />
-          <div className='mt-2 font-semibold text-2xl font-Rspring'>{position}</div>
-        </div>
-        <img src="/AboutUs/w1.svg" alt="team member" className={`${bgColor} ${style3}  ${style2}   h-[250px] lg:h-[319px] border-black border-x-4 border-b-4 lg:w-auto`} />
-      </div>
-    </>
-  )
 };
 
 export default AboutUs;

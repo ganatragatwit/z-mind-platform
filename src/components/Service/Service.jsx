@@ -3,12 +3,12 @@ import { HashLink as Link } from 'react-router-hash-link';
 
 function Service() {
     const services = [
-        { name: "WANNA TALK ABOUT IT ?", link: "#Talk", bgColor: "bg-[#eba0b1]" },
-        { name: "WHO DO YOU THINK NEEDS HELP ?", link: "#Help", bgColor: "bg-[#9097FD]" },
-        { name: "BOOK A SESSION", link: "#Session", bgColor: "bg-[#F5F5A0]" },
-        { name: "DIGITAL DETOX", link: "#Detox", bgColor: "bg-[#9BC5C2]" },
-        { name: "AI BASED DREAM ANALYZER", link: "#Dream", bgColor: "bg-[#EFDDD8]" },
-        { name: "AUDIO AND VIDEO THERAPY", link: "#Therapy", bgColor: "bg-[#87CEFA]" }
+        { name: "WANNA TALK ABOUT IT ?", link: "#Talk", bgColor: "bg-[#0F4FA8]" },
+        { name: "WHO DO YOU THINK NEEDS HELP ?", link: "#Help", bgColor: "bg-[#0F4FA8]" },
+        { name: "BOOK A SESSION", link: "#Session", bgColor: "bg-[#0F4FA8]" },
+        { name: "DIGITAL DETOX", link: "#Detox", bgColor: "bg-[#0F4FA8]" },
+        { name: "AI BASED DREAM ANALYZER", link: "#Dream", bgColor: "bg-[#0F4FA8]" },
+        { name: "AUDIO AND VIDEO THERAPY", link: "#Therapy", bgColor: "bg-[#0F4FA8]" }
     ];
 
     return (

@@ -96,3 +96,31 @@
     font-weight: normal;
     font-style: normal;
   }
+
+:root {
+  --clue: #0f4fa8;
+  --clue-light: #c9dfff;
+  --white: #ffffff;
+  --text: #0a2f61;
+}
+
+body {
+  background: var(--clue-light);
+  color: var(--text);
+}
+
+.theme-clue {
+  background-color: var(--clue) !important;
+  color: var(--white) !important;
+}
+
+.theme-white {
+  background-color: var(--white) !important;
+  color: var(--text) !important;
+}
+
+/* Disable all media content to satisfy site request */
+img, video, .blog, .blog-card, .blog-title, .blog-content {
+  display: none !important;
+}
+

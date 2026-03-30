@@ -1,41 +1,15 @@
-import React, { useState, useEffect } from 'react';
-import { Swiper, SwiperSlide } from 'swiper/react';
-import 'swiper/css';
-import 'swiper/css/navigation';
-import { Navigation } from 'swiper/modules';
-import Day from '../pages/Detox-Sleep/Day/Day';
-import Night from '../pages/Detox-Sleep/Night/Night';
+﻿import { Link } from 'react-router-dom';
 
 function Detox() {
-  const [isDaytime, setIsDaytime] = useState(true);
-
-  useEffect(() => {
-    const checkTime = () => {
-      const now = new Date();
-      const indiaTime = new Date(now.toLocaleString('en-US', { timeZone: 'Asia/Kolkata' }));
-      const hours = indiaTime.getHours();
-      setIsDaytime(hours >= 6 && hours < 18);
-    };
-
-    checkTime();
-    const intervalId = setInterval(checkTime, 60000); 
-
-    return () => clearInterval(intervalId);
-  }, []);
-
-  const slides = isDaytime ? [<Day />, <Night />] : [<Night />, <Day />];
-
   return (
-    <Swiper
-      navigation={true}
-      modules={[Navigation]}
-      spaceBetween={50}
-      slidesPerView={1}
-    >
-      {slides.map((slide, index) => (
-        <SwiperSlide key={index}>{slide}</SwiperSlide>
-      ))}
-    </Swiper>
+    <div className="p-8 sm:p-16 theme-white min-h-screen">
+      <h1 className="text-3xl sm:text-4xl font-bold text-[#0f4fa8]">Youth Digital Wellbeing</h1>
+      <p className="mt-3 text-[#123f71]">Digital detox designed for safe digital habits and balanced screen-time.
+      </p>
+      <div className="mt-6">
+        <Link to="/youth-wellbeing" className="inline-block px-5 py-2 bg-[#0f4fa8] text-white rounded-lg">Go to Youth Wellbeing</Link>
+      </div>
+    </div>
   );
 }
 

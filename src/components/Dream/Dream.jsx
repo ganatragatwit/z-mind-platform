@@ -1,24 +1,14 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import "./Dream.css"
 
 function Dream() {
   return (
-    <div id='Dream' className='bg-custom h-screen flex justify-center items-center'>
-      <div className='relative flex flex-col justify-center items-center text-black p-3 md:p-10'>
-        <h1 className='text-3xl  sm:text-6xl md:text-5xl lg:text-8xl xl:text-7xl  font-galpike text-center'>
-          Try our AI Based
-        </h1>
-        <img src="/dream/line.svg" alt="line" className='absolute left-14 -top-5 lg:top-3 scale-[.5] lg:scale-75 lg:left-72 mb-3 ' />
-        <div className='font-RocaHeavyItalic mt-7  text-3xl sm:text-5xl md:text-5xl lg:text-4xl xl:text-5xl text-center'>
-          Dream Analyzer
-        </div>
-        <Link to="/dream-analyzer">
-          <button className="mt-10 md:mt-14 px-4 md:px-6 py-2 md:py-3 text-xl sm:text-2xl md:text-2xl lg:text-3xl bg-[#42536A] text-white rounded-full hover:bg-[#e0dfdc] hover:text-black transition duration-300">
-            Give it a go
-          </button>
-        </Link>
-      </div>
+    <div className='bg-white py-24 px-4 text-center'>
+      <h1 className='text-4xl sm:text-5xl font-extrabold text-[#0f4fa8]'>Try our AI Based Dream Analyzer</h1>
+      <p className='mt-4 text-lg sm:text-xl text-[#264f93] max-w-3xl mx-auto'>Get evidence-based interpretation of underlying themes and personal wellbeing signals through your dreams, with no images or media distractions.</p>
+      <Link to='/dream-analyzer'>
+        <button className='mt-8 px-7 py-3 text-xl rounded-full border-2 border-[#0f4fa8] text-[#0f4fa8] bg-white hover:bg-[#edf5ff] transition'>Start analysis</button>
+      </Link>
     </div>
   );
 }

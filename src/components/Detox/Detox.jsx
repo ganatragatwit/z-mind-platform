@@ -1,28 +1,13 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import './Detox.css'
 
 function Detox() {
   return (
-    <div className='bg-[#FBF4EE] text-center'>
-      <div className='p-4 sm:p-7 text-4xl sm:text-6xl font-betofin'>Digital Detox</div>
-      <div className='text-center text-xl sm:text-3xl bg-[#372E2C] text-white opacity-70 p-4'>
-        Harmonize Your Inner Self And Your Body While
-        <div className='text-center'>Meditating Your Blues Away.</div>
-      </div>
-      <div className='bg-white rounded-full h-64 w-64 sm:h-96 sm:w-96 mx-auto relative'>
-        <div className='sm:flex hidden'>
-          <img src="/Detox/women.svg" alt="w" className='-mt-24 -ml-20 scale-110 z-10' />
-          <img src="/Detox/men.svg" alt="m" className='-mt-40 -ml-48 ' />
-        </div>
-        <div className='sm:hidden'>
-          <img src="/Detox/women.svg" alt="w" className='absolute  top-[88px] left-1/2 transform  -translate-x-1/2 -translate-y-1/2 scale-125' />
-        </div>
-      </div>
-      <Link to="/digital-detox">
-        <button className="mb-7 px-4 sm:px-6 py-2 sm:py-3 mt-6 sm:mt-10 text-xl sm:text-2xl bg-[#E8D9CA] border-4 border-black text-black rounded-full hover:bg-[#DFDBF4] hover:text-black transition duration-300 hover:text-medium hover:font-semibold">
-          Explore Now
-        </button>
+    <div className='bg-white text-center py-16 px-4'>
+      <h2 className='text-4xl sm:text-5xl font-bold text-[#0f4fa8]'>Digital Detox</h2>
+      <p className='mt-4 text-xl text-[#264f93] max-w-3xl mx-auto'>Reset your digital habits with simple guided routines for screen balance and mindfulness. No media required.</p>
+      <Link to='/digital-detox'>
+        <button className='mt-8 px-8 py-3 rounded-full border-2 border-[#0f4fa8] text-[#0f4fa8] bg-white hover:bg-[#f4f9ff] transition'>Start now</button>
       </Link>
     </div>
   );
