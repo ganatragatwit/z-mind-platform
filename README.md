@@ -12,7 +12,7 @@ Z-MIND is a national digital mental health and wellbeing platform designed for Z
 
 ## 🌟 Features
 
-### 1) **💬 Wanna Talk about it - Talk to Yuri**  
+### 1) **💬 Wanna Talk about it - Talk to ChatBot**  
 AI chatbot offering empathetic, friend-like emotional support.
 
 ### 2) **🧠 Who do you think needs help?**  
