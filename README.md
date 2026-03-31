@@ -2,7 +2,7 @@
 
 1. Clone the repository to your local machine using the following command:
     ```bash
-    git clone https://github.com/Sukoon-A-Mental-Wellness-Platform/website.git](https://github.com/ganatragatwit/z-mind-platform.git)
+    git clone https://github.com/ganatragatwit/z-mind-platform.git
     ```
 
 2. Navigate to the project directory:
