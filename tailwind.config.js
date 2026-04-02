@@ -1,4 +1,5 @@
 /** @type {import('tailwindcss').Config} */
+
 export default {
   content: [
     "./index.html",
@@ -17,7 +18,7 @@ export default {
       textShadow: {
         'custom': '1px 1px 2px rgba(0, 0, 0, 0.5)',
       },
-
+ 
       fontFamily: {
         Roca: ['Roca', 'sans-serif'],
         galpike: ['galpike', 'sans-serif'],
