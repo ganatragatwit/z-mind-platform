@@ -70,8 +70,9 @@ function HomePage() {
 
       <Separator />
 
-      <section className="bg-[#0f4fa8] py-12">
-        <div className="max-w-screen-xl mx-auto px-4">
+      <section className="relative overflow-hidden bg-gradient-to-br from-[#1a5fc4] via-[#0f4fa8] to-[#0a3a7f] py-12">
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_rgba(255,255,255,0.15),_transparent_30%),radial-gradient(circle_at_bottom_left,_rgba(86,191,255,0.10),_transparent_25%)] pointer-events-none" />
+        <div className="relative z-10 max-w-screen-xl mx-auto px-4">
           <h2 className="text-3xl text-white font-bold text-center">Z-MIND Feature Modules</h2>
           <p className="mt-4 text-center text-[#d6e9ff] max-w-3xl mx-auto">
             A trusted Z-MIND ecosystem for mental wellbeing, family resilience, youth support and national policy insights.

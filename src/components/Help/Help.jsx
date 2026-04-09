@@ -68,8 +68,10 @@ function Help() {
 
       {showModal && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/70 px-4">
-          <div className="w-full max-w-xl rounded-[32px] bg-white p-8 shadow-2xl">
-            <button onClick={closeModal} className="absolute right-6 top-6 text-xl font-bold text-[#0f4fa8]">✕</button>
+          <div className="relative w-full max-w-xl rounded-[32px] bg-white p-8 shadow-2xl">
+            <button onClick={closeModal} aria-label="Close form" className="absolute right-4 top-4 inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 bg-slate-100 text-xl font-bold text-[#0f4fa8] shadow-sm hover:bg-slate-200">
+              ✕
+            </button>
             <h3 className="text-3xl font-bold text-[#0f4fa8]">{activeCard.text} Support Form</h3>
             <p className="mt-3 text-sm text-slate-600">Share a few details and we’ll help you find the right next step.</p>
             <form onSubmit={handleSubmit} className="mt-6 space-y-5">
