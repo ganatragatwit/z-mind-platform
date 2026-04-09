@@ -8,13 +8,13 @@ export default {
   theme: {
     extend: {
       rotate: {
-        '180': '-180',
+         '180': '-180',
       },
 
       margin: {
         '20vh': '20vh',
       },
-
+  
       textShadow: {
         'custom': '1px 1px 2px rgba(0, 0, 0, 0.5)',
       },

@@ -105,8 +105,11 @@
 }
 
 body {
-  background: var(--clue-light);
+  min-height: 100vh;
+  background: linear-gradient(180deg, #e8e9ff 0%, #f8fbff 45%, #e8f1ff 100%);
   color: var(--text);
+  font-family: 'rocaLt', system-ui, sans-serif;
+  scroll-behavior: smooth;
 }
 
 .theme-clue {
@@ -119,8 +122,29 @@ body {
   color: var(--text) !important;
 }
 
-/* Disable all media content to satisfy site request */
-img, video, .blog, .blog-card, .blog-title, .blog-content {
+/* Keep blog-specific wrappers hidden while allowing site imagery and video to display */
+.blog, .blog-card, .blog-title, .blog-content {
   display: none !important;
+}
+
+img, video {
+  max-width: 100%;
+  height: auto;
+}
+
+.about-theme-swap h1,
+.about-theme-swap h2,
+.about-theme-swap h3,
+.about-theme-swap h4,
+.about-theme-swap .large-text {
+  color: #000 !important;
+}
+
+.about-theme-swap p,
+.about-theme-swap small,
+.about-theme-swap span,
+.about-theme-swap li,
+.about-theme-swap .small-text {
+  color: #fff !important;
 }
 

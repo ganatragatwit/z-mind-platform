@@ -1,10 +1,8 @@
-import React, { useState, useEffect, useRef } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { useNavigate } from 'react-router-dom';
 import { Turn as Hamburger } from 'hamburger-react';
 
 const Navbar = () => {
-  const navigate = useNavigate();
   const [isOpen, setIsOpen] = useState(false);
   const dropdownRef = useRef(null);
 
@@ -29,12 +27,13 @@ const Navbar = () => {
 
   return (
     <nav className="top-0 bg-[#122620] p-4 flex justify-between items-center shadow-shd">
-      <img
-        src="/zcsif_official_logo.png"
-        alt="ZCSIF official logo"
-        className="w-32 h-auto cursor-pointer"
-        onClick={() => navigate('/')}
-      />
+      <div className="flex items-center gap-3">
+        <img src="/zcsif_official_logo.png" alt="Z-MIND logo" className="h-14 w-auto" />
+        <div className="flex flex-col text-white">
+          <span className="text-lg font-bold">Z-MIND</span>
+          <span className="text-xs text-cyan-200">Digital wellbeing for Zambia</span>
+        </div>
+      </div>
 
       <div className="flex items-center space-x-4 relative">
         <div className="lg:hidden block" ref={dropdownRef}>
@@ -75,15 +74,15 @@ const Navbar = () => {
           )}
         </div>
         <div className="lg:block hidden">
-          <a href="/about-us" className="text-white text-2xl hover:underline p-5">
+          <Link to="/about-us" className="text-white text-lg font-medium hover:text-cyan-200 p-5">
             About us
-          </a>
-          <a
-            href="/book-session"
-            className="text-white text-2xl hover:underline p-5"
+          </Link>
+          <Link
+            to="/book-session"
+            className="text-white text-lg font-medium hover:text-cyan-200 p-5"
           >
             Find support
-          </a>
+          </Link>
 
           <div className="dropdown dropdown-hover z-20">
             <div

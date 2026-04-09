@@ -3,13 +3,19 @@ import "./star.css";
 
 function Hero() {
   return (
-    <section className="theme-clue md:rounded-bl-[180px] lg:rounded-bl-[260px] shadow-shd">
-      <div className="flex flex-col justify-center items-center px-4 lg:px-0 py-16">
-        <div className="text-white mt-8 lg:mt-14 text-center max-w-2xl">
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black">Z-MIND: Zambia National Digital Mental Health Ecosystem</h1>
-          <p className="mt-4 text-lg sm:text-xl text-[#b8dac8]">A secure multi-channel platform for family resilience, youth protection, and data-driven wellbeing.</p>
-          <p className="mt-6 text-base sm:text-lg text-[#cfe8ef]">AI triage, anonymous assessment, tele-counseling, USSD + WhatsApp access, and a National Mental Health Data Observatory. Built with the Zambian Cybersecurity Initiative Foundation aesthetic.</p>
-          <button className="mt-8 px-6 py-3 rounded-full text-lg bg-white text-[#0f4fa8] font-bold hover:opacity-90 transition">Explore Z-MIND</button>
+    <section className="relative overflow-hidden theme-clue shadow-shd">
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,_rgba(255,255,255,0.20),_transparent_25%),radial-gradient(circle_at_top_right,_rgba(86,191,255,0.18),_transparent_20%)] pointer-events-none" />
+      <div className="relative mx-auto max-w-6xl px-4 py-20 lg:py-28">
+        <div className="flex flex-col justify-center items-center text-center">
+          <div className="inline-flex items-center rounded-full border border-white/25 bg-white/10 px-4 py-2 text-sm text-white/90 backdrop-blur-sm">
+            Zambia national wellbeing platform powered by Z-MIND
+          </div>
+          <h1 className="mt-8 text-4xl sm:text-5xl lg:text-6xl font-black text-white leading-tight">Z-MIND: Zambia’s National Digital Mental Health Ecosystem</h1>
+          <p className="mt-6 max-w-3xl text-base sm:text-lg text-[#cfe8ef]">A secure, inclusive support network for family resilience, youth protection, anonymous mental health screening, tele-counseling and national data insights.</p>
+          <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+            <a href="/about-us" className="inline-flex items-center justify-center rounded-full bg-white px-8 py-3 text-lg font-semibold text-[#0f4fa8] shadow-lg shadow-blue-500/20 transition hover:-translate-y-0.5 hover:bg-slate-100">Explore Z-MIND</a>
+            <a href="/book-session" className="inline-flex items-center justify-center rounded-full border border-white/50 bg-white/10 px-8 py-3 text-lg font-semibold text-white transition hover:border-white hover:bg-white/15">Request support</a>
+          </div>
         </div>
       </div>
     </section>

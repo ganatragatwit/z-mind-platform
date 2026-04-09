@@ -3,10 +3,9 @@ import Hero from '../../components/Hero/Hero'
 
 function FrontPage() {
   return (
-    <div className=' bg-[#E3DFF8] ' id='Talk'>
+    <div className='bg-gradient-to-br from-[#dde7ff] via-[#e3f0ff] to-[#d7f6ff]' id='Talk'>
       <Hero />
     </div>
-
   )
 }
 

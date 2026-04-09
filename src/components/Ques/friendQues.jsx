@@ -36,7 +36,7 @@ function QuesFriend() {
 
     const model = genAI.getGenerativeModel({
         model: "gemini-1.5-pro",
-        systemInstruction: "You are a mental health analyser tool on a mental health platform 'Sukoon'. You will recieve questions and the answers which the user has given and you have to provide an analysis to the user of their answers in a short and concise manner in not more than 250 words. Don't provide any help based resources. Refrain from using strong words like depression. Do not mention that you are an AI."
+        systemInstruction: "You are a mental health analyser tool on a mental health platform 'Z-MIND'. You will recieve questions and the answers which the user has given and you have to provide an analysis to the user of their answers in a short and concise manner in not more than 250 words. Don't provide any help based resources. Refrain from using strong words like depression. Do not mention that you are an AI."
     });
 
     const generationConfig = {
@@ -84,8 +84,8 @@ function QuesFriend() {
         console.log("Book a session clicked");
     };
 
-    const handleTalkToYuri = () => {
-        console.log("Talk to Yuri clicked");
+    const handleTalkToZimi = () => {
+        console.log("Talk to Zimi clicked");
     };
     const handleAnswerClick = (selectedAnswer) => {
         const newAnswers = [...answers, selectedAnswer];
@@ -155,7 +155,7 @@ function QuesFriend() {
                             </Link>
                             <Link to="">
                                 <button className="mt-10 md:mt-14 px-4 md:px-6 py-2 md:py-2 text-xl sm:text-2xl md:text-2xl lg:text-2xl bg-[#e6eddd] text-black rounded-2xl hover:bg-[#dfedce] hover:text-black transition duration-300">
-                                    Talk to Yuri
+                                    Talk to Zimi
                                 </button>
                             </Link>
                         </div>

@@ -1,10 +1,10 @@
-import React, { useState } from "react";
+import { useState } from "react";
 
 function Help() {
   const cards = [
-    { text: "Me", link: "/my-questions", description: "Self-assessment for your own wellbeing." },
-    { text: "A Friend", link: "/friend-questions", description: "Help a friend with confidential support recommendations." },
-    { text: "A Family Member", link: "/family-questions", description: "Support a family member with family resilience guidance." },
+    { text: "Me", description: "Self-assessment for your own wellbeing." },
+    { text: "A Friend", description: "Help a friend with confidential support recommendations." },
+    { text: "A Family Member", description: "Support a family member with family resilience guidance." },
   ];
 
   const [activeCard, setActiveCard] = useState(null);
@@ -29,46 +29,65 @@ function Help() {
   };
 
   return (
-    <div className="flex flex-col lg:flex-row justify-center items-start bg-[#f4f9ff] p-8 lg:p-16 rounded-xl shadow-lg">
-      <div className="w-full lg:w-1/2 flex flex-col items-center lg:items-start">
-        <img src="/Brain/Brain.svg" alt="brain" className="w-64 lg:w-72" />
-        <div className="mt-6 text-4xl lg:text-6xl font-bold text-[#0f4fa8]">Who do you think needs help?</div>
-        <p className="mt-4 text-[#0f4fa8] max-w-md">Choose one of the categories below and fill in a quick support form. We'll guide the next steps for that person.
-        </p>
-      </div>
+    <div className="relative overflow-hidden rounded-[36px] bg-gradient-to-br from-[#ff9bb9] via-[#f16a9c] to-[#d24b83] p-8 lg:p-16 shadow-[0_35px_95px_rgba(241,106,156,0.18)]">
+      <div className="absolute inset-x-0 top-0 h-40 bg-white/10 blur-3xl" />
+      <div className="relative grid gap-10 lg:grid-cols-[1.2fr_0.8fr]">
+        <div className="flex flex-col justify-center">
+          <span className="inline-flex rounded-full border border-white/30 bg-white/10 px-4 py-2 text-sm text-white/90 mb-4">Quick support triage</span>
+          <h2 className="text-4xl sm:text-5xl font-black text-white">Who do you think needs help?</h2>
+          <p className="mt-5 max-w-xl text-lg text-white/90">Choose one of the options and complete a brief form. Z-MIND will guide the next step with discrete support and clear care direction.</p>
+          <div className="mt-8 grid gap-3 sm:grid-cols-3">
+            <div className="rounded-3xl border border-white/20 bg-white/10 p-4 text-white/90">
+              <div className="text-2xl font-bold">01</div>
+              <p className="mt-2 text-sm">Select who needs support.</p>
+            </div>
+            <div className="rounded-3xl border border-white/20 bg-white/10 p-4 text-white/90">
+              <div className="text-2xl font-bold">02</div>
+              <p className="mt-2 text-sm">Share the key concern confidentially.</p>
+            </div>
+            <div className="rounded-3xl border border-white/20 bg-white/10 p-4 text-white/90">
+              <div className="text-2xl font-bold">03</div>
+              <p className="mt-2 text-sm">Receive tailored guidance instantly.</p>
+            </div>
+          </div>
+        </div>
 
-      <div className="w-full lg:w-1/2 mt-8 lg:mt-0 grid gap-4">
-        {cards.map((card) => (
-          <button
-            key={card.text}
-            onClick={() => openModal(card)}
-            className="text-left px-5 py-4 border border-[#0f4fa8] bg-white text-[#0f4fa8] rounded-lg hover:bg-[#e9f2ff] transition"
-          >
-            <div className="font-semibold text-xl">{card.text}</div>
-            <div className="text-sm mt-1 text-[#264f93]">{card.description}</div>
-          </button>
-        ))}
+        <div className="space-y-4">
+          {cards.map((card) => (
+            <button
+              key={card.text}
+              onClick={() => openModal(card)}
+              className="w-full rounded-3xl border border-white/25 bg-white p-6 text-left text-[#0f4fa8] shadow-lg transition hover:-translate-y-1 hover:shadow-2xl"
+            >
+              <div className="text-xl font-semibold">{card.text}</div>
+              <div className="mt-2 text-sm text-slate-600">{card.description}</div>
+            </button>
+          ))}
+        </div>
       </div>
 
       {showModal && (
-        <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
-          <div className="bg-white rounded-xl w-full max-w-lg p-6 shadow-2xl relative">
-            <button onClick={closeModal} className="absolute top-4 right-4 text-[#0f4fa8] font-bold">✕</button>
-            <h3 className="text-2xl font-bold text-[#0f4fa8]">{activeCard.text} Support Form</h3>
-            <form onSubmit={handleSubmit} className="mt-4 space-y-4">
-              <div>
-                <label className="block text-sm font-medium text-[#0f4fa8]">Name</label>
-                <input type="text" value={formData.name} onChange={(e) => setFormData({ ...formData, name: e.target.value })} className="w-full px-3 py-2 border border-[#0f4fa8] rounded" required />
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/70 px-4">
+          <div className="w-full max-w-xl rounded-[32px] bg-white p-8 shadow-2xl">
+            <button onClick={closeModal} className="absolute right-6 top-6 text-xl font-bold text-[#0f4fa8]">✕</button>
+            <h3 className="text-3xl font-bold text-[#0f4fa8]">{activeCard.text} Support Form</h3>
+            <p className="mt-3 text-sm text-slate-600">Share a few details and we’ll help you find the right next step.</p>
+            <form onSubmit={handleSubmit} className="mt-6 space-y-5">
+              <div className="grid gap-4 sm:grid-cols-2">
+                <label className="space-y-2 text-sm text-slate-700">
+                  <span>Name</span>
+                  <input type="text" value={formData.name} onChange={(e) => setFormData({ ...formData, name: e.target.value })} className="w-full rounded-2xl border border-slate-300 px-4 py-3 focus:border-[#0f4fa8] focus:ring-2 focus:ring-[#0f4fa8]/20" required />
+                </label>
+                <label className="space-y-2 text-sm text-slate-700">
+                  <span>Primary concern</span>
+                  <input type="text" value={formData.issue} onChange={(e) => setFormData({ ...formData, issue: e.target.value })} className="w-full rounded-2xl border border-slate-300 px-4 py-3 focus:border-[#0f4fa8] focus:ring-2 focus:ring-[#0f4fa8]/20" required />
+                </label>
               </div>
-              <div>
-                <label className="block text-sm font-medium text-[#0f4fa8]">Primary concern</label>
-                <input type="text" value={formData.issue} onChange={(e) => setFormData({ ...formData, issue: e.target.value })} className="w-full px-3 py-2 border border-[#0f4fa8] rounded" required />
-              </div>
-              <div>
-                <label className="block text-sm font-medium text-[#0f4fa8]">Details</label>
-                <textarea value={formData.details} onChange={(e) => setFormData({ ...formData, details: e.target.value })} className="w-full px-3 py-2 border border-[#0f4fa8] rounded" rows={4} required />
-              </div>
-              <button type="submit" className="px-5 py-2 bg-[#0f4fa8] text-white rounded-lg">Submit</button>
+              <label className="space-y-2 text-sm text-slate-700">
+                <span>Details</span>
+                <textarea value={formData.details} onChange={(e) => setFormData({ ...formData, details: e.target.value })} className="w-full rounded-2xl border border-slate-300 px-4 py-3 focus:border-[#0f4fa8] focus:ring-2 focus:ring-[#0f4fa8]/20" rows={5} required />
+              </label>
+              <button type="submit" className="inline-flex items-center justify-center rounded-full bg-[#0f4fa8] px-6 py-3 text-white transition hover:bg-[#0d3f87]">Submit request</button>
             </form>
           </div>
         </div>

@@ -1,8 +1,6 @@
-﻿import React from 'react';
-
-function About() {
+﻿function About() {
   return (
-    <div className='theme-white min-h-screen'>
+    <div className='bg-[#021b20]'>
       {/* <div className='max-w-6xl mx-auto px-4 py-10 lg:py-16 space-y-10'>
         <div className='text-center'>
           <p className='text-sm font-semibold uppercase tracking-widest text-[#f2b819]'>Zambian Cybersecurity Initiative Foundation</p>
@@ -78,7 +76,9 @@ function About() {
           <p className='mt-3 text-[#c9e2ee] text-sm sm:text-base'>Alignment: SDG 3, 5, 8, 10, 16. Z-MIND: a national resilience architecture for Zambia’s digital future.</p>
         </section>
       </div> */}
-      <div className='bg-[#021b20] text-[#8fb9c6] py-6 text-center text-xs'>Powered by Z-MIND and the principles of the Zambian Cybersecurity Initiative Foundation web identity.</div>
+      <div className='about-theme-swap'>
+        <div className='bg-[#021b20] text-white py-6 text-center text-xs'>Powered by Z-MIND and the principles of the Zambian Cybersecurity Initiative Foundation web identity.</div>
+      </div>
     </div>
   );
 }

@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import FrontPage from '../pages/FrontPage/FrontPage'
 import About from '../pages/About/About'
 import HelpPage from '../pages/HelpPage/HelpPage'
@@ -8,49 +9,101 @@ import TherapyPage from '../pages/TherapyPage/TherapyPage'
 import ArticlePage from '../pages/ArticlePage/ArticlePage'
 import DostPage from '../pages/DostPage/DostPage'
 
+const Separator = () => (
+  <div className="mx-auto h-1 w-40 rounded-full bg-gradient-to-r from-[#3f64b3] via-[#62b6ff] to-[#e66ba3] shadow-lg" />
+)
 
 function HomePage() {
   return (
-    <div>
-      <FrontPage />
-      <About />
-      <HelpPage />
-      <SessionPage />
-      <DetoxPage />
-      <Dream />
-      <TherapyPage />
-      <img src="/heal.svg" alt="" className="w-full lg:block hidden" />
-      <ArticlePage />
-      <DostPage />
-      <div className="bg-white p-8 lg:p-16">
-        <h2 className="text-3xl text-[#0f4fa8] font-bold text-center">Z-MIND Feature Modules</h2>
-        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          <a href="/ai-triage" className="border border-[#0f4fa8] rounded-lg p-5 hover:shadow-lg">
-            <h3 className="text-xl font-semibold">AI-assisted Triage</h3>
-            <p>Quick analysis of emotional state and next step guidance.</p>
-          </a>
-          <a href="/self-assessment" className="border border-[#0f4fa8] rounded-lg p-5 hover:shadow-lg">
-            <h3 className="text-xl font-semibold">Anonymous Self-Assessment</h3>
-            <p>Interactive mental health risk scoring with anonymized answers.</p>
-          </a>
-          <a href="/tele-counseling" className="border border-[#0f4fa8] rounded-lg p-5 hover:shadow-lg">
-            <h3 className="text-xl font-semibold">Tele-Counseling</h3>
-            <p>Connect to licensed professionals across Zambia via voice or video.</p>
-          </a>
-          <a href="/youth-wellbeing" className="border border-[#0f4fa8] rounded-lg p-5 hover:shadow-lg">
-            <h3 className="text-xl font-semibold">Youth Wellbeing</h3>
-            <p>Digital wellbeing modules for schools and young people.</p>
-          </a>
-          <a href="/family-resilience" className="border border-[#0f4fa8] rounded-lg p-5 hover:shadow-lg">
-            <h3 className="text-xl font-semibold">Family Resilience</h3>
-            <p>Divorce recovery, co-parenting, child trauma and financial support.</p>
-          </a>
-          <a href="/data-observatory" className="border border-[#0f4fa8] rounded-lg p-5 hover:shadow-lg">
-            <h3 className="text-xl font-semibold">Data Observatory</h3>
-            <p>Policy dashboards with anonymized national mental health trends.</p>
-          </a>
+    <div className="space-y-12">
+      <section className="overflow-hidden">
+        <FrontPage />
+      </section>
+
+      <Separator />
+
+      <section className="overflow-hidden">
+        <About />
+      </section>
+
+      <Separator />
+
+      <section className="overflow-hidden">
+        <HelpPage />
+      </section>
+
+      <Separator />
+
+      <section className="overflow-hidden">
+        <SessionPage />
+      </section>
+
+      <Separator />
+
+      <section className="overflow-hidden">
+        <DetoxPage />
+      </section>
+
+      <Separator />
+
+      <section className="overflow-hidden">
+        <Dream />
+      </section>
+
+      <Separator />
+
+      <section className="overflow-hidden">
+        <TherapyPage />
+      </section>
+
+      <Separator />
+
+      <section className="overflow-hidden">
+        <ArticlePage />
+      </section>
+
+      <Separator />
+
+      <section className="overflow-hidden">
+        <DostPage />
+      </section>
+
+      <Separator />
+
+      <section className="bg-[#0f4fa8] py-12">
+        <div className="max-w-screen-xl mx-auto px-4">
+          <h2 className="text-3xl text-white font-bold text-center">Z-MIND Feature Modules</h2>
+          <p className="mt-4 text-center text-[#d6e9ff] max-w-3xl mx-auto">
+            A trusted Z-MIND ecosystem for mental wellbeing, family resilience, youth support and national policy insights.
+          </p>
+          <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <Link to="/ai-triage" className="group bg-white border border-[#0f4fa8] text-black rounded-3xl p-6 hover:shadow-2xl hover:-translate-y-1 transition-transform duration-200">
+              <h3 className="text-xl font-semibold">AI-assisted Triage</h3>
+              <p className="mt-3 text-sm text-[#2a3f65]">Quick analysis of emotional state and next step guidance.</p>
+            </Link>
+            <Link to="/self-assessment" className="group bg-white border border-[#0f4fa8] text-black rounded-3xl p-6 hover:shadow-2xl hover:-translate-y-1 transition-transform duration-200">
+              <h3 className="text-xl font-semibold">Anonymous Self-Assessment</h3>
+              <p className="mt-3 text-sm text-[#2a3f65]">Interactive mental health risk scoring with anonymized answers.</p>
+            </Link>
+            <Link to="/tele-counseling" className="group bg-white border border-[#0f4fa8] text-black rounded-3xl p-6 hover:shadow-2xl hover:-translate-y-1 transition-transform duration-200">
+              <h3 className="text-xl font-semibold">Tele-Counseling</h3>
+              <p className="mt-3 text-sm text-[#2a3f65]">Connect to licensed professionals across Zambia via voice or video.</p>
+            </Link>
+            <Link to="/youth-wellbeing" className="group bg-white border border-[#0f4fa8] text-black rounded-3xl p-6 hover:shadow-2xl hover:-translate-y-1 transition-transform duration-200">
+              <h3 className="text-xl font-semibold">Youth Wellbeing</h3>
+              <p className="mt-3 text-sm text-[#2a3f65]">Digital wellbeing modules for schools and young people.</p>
+            </Link>
+            <Link to="/family-resilience" className="group bg-white border border-[#0f4fa8] text-black rounded-3xl p-6 hover:shadow-2xl hover:-translate-y-1 transition-transform duration-200">
+              <h3 className="text-xl font-semibold">Family Resilience</h3>
+              <p className="mt-3 text-sm text-[#2a3f65]">Divorce recovery, co-parenting, child trauma and financial support.</p>
+            </Link>
+            <Link to="/data-observatory" className="group bg-white border border-[#0f4fa8] text-black rounded-3xl p-6 hover:shadow-2xl hover:-translate-y-1 transition-transform duration-200">
+              <h3 className="text-xl font-semibold">Data Observatory</h3>
+              <p className="mt-3 text-sm text-[#2a3f65]">Policy dashboards with anonymized national mental health trends.</p>
+            </Link>
+          </div>
         </div>
-      </div>
+      </section>
     </div>
   )
 }
