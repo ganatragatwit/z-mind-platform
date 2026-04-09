@@ -14,9 +14,9 @@ const Footer = () => {
             </div>
           </div>
           <div className="flex items-center gap-4">
-            <SocialIcon url="https://linkedin.com" style={{ height: 34, width: 34 }} className="!rounded-full" />
-            <SocialIcon url="https://instagram.com/healwithzmind" style={{ height: 34, width: 34 }} className="!rounded-full" />
-            <SocialIcon url="mailto:hello@zmind.org" style={{ height: 34, width: 34 }} className="!rounded-full" />
+            <SocialIcon url="https://www.linkedin.com/company/zambian-cyber-security-initiative-foundation-zcsif/posts/?feedView=all" style={{ height: 34, width: 34 }} className="!rounded-full" />
+            <SocialIcon url="https://www.instagram.com/cyberzambia/" style={{ height: 34, width: 34 }} className="!rounded-full" />
+            <SocialIcon url="mailto:tshinseki@zcsi-foundation.org" style={{ height: 34, width: 34 }} className="!rounded-full" />
           </div>
         </div>
 

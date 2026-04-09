@@ -5,7 +5,7 @@ function Audio() {
     const [currentAudio, setCurrentAudio] = useState('/Therapy-AV/audio3.mp3');
     const audioRef = useRef();
 
-    const audios = [
+    /*const audios = [
         {
             img: "/AV/a1.svg",
             song: "/Therapy-AV/audio3.mp3"
@@ -75,7 +75,7 @@ function Audio() {
                 />
             </div>
         </div>
-    );
+    );*/
 }
 
 export default Audio;

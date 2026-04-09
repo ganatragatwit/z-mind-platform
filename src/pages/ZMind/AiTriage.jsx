@@ -18,7 +18,7 @@ function AiTriage() {
 
   return (
     <div className="p-8 sm:p-16 theme-white min-h-screen">
-      <h1 className="text-3xl sm:text-4xl font-bold text-[#0f4fa8]">AI-assisted Mental Health Triage</h1>
+      <h1 className="text-3xl sm:text-4xl font-bold text-">AI-assisted Mental Health Triage</h1>
       <p className="mt-4 text-[#123f71]">Enter your feelings and experiences; our triage engine provides the risk pointer and connects you to the right pathway.</p>
       <form onSubmit={handleSubmit} className="mt-6 space-y-4">
         <textarea

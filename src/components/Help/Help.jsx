@@ -33,21 +33,21 @@ function Help() {
       <div className="absolute inset-x-0 top-0 h-40 bg-white/10 blur-3xl" />
       <div className="relative grid gap-10 lg:grid-cols-[1.2fr_0.8fr]">
         <div className="flex flex-col justify-center">
-          <span className="inline-flex rounded-full border border-white/30 bg-white/10 px-4 py-2 text-sm text-white/90 mb-4">Quick support triage</span>
-          <h2 className="text-4xl sm:text-5xl font-black text-white">Who do you think needs help?</h2>
-          <p className="mt-5 max-w-xl text-lg text-white/90">Choose one of the options and complete a brief form. Z-MIND will guide the next step with discrete support and clear care direction.</p>
+          <span className="inline-flex rounded-full border border-gray-300 bg-gray-200 px-4 py-2 text-sm text-gray-700 mb-4">Quick support triage</span>
+          <h2 className="text-4xl sm:text-5xl font-black text-white">Who Needs Help?</h2>
+          <p className="mt-5 max-w-xl text-lg text-black/90">Choose one of the options and complete a brief form. Z-MIND will guide the next step with discrete support and clear care direction.</p>
           <div className="mt-8 grid gap-3 sm:grid-cols-3">
             <div className="rounded-3xl border border-white/20 bg-white/10 p-4 text-white/90">
               <div className="text-2xl font-bold">01</div>
-              <p className="mt-2 text-sm">Select who needs support.</p>
+              <p className="mt-2 text-sm text-black/90">Select who needs support.</p>
             </div>
             <div className="rounded-3xl border border-white/20 bg-white/10 p-4 text-white/90">
               <div className="text-2xl font-bold">02</div>
-              <p className="mt-2 text-sm">Share the key concern confidentially.</p>
+              <p className="mt-2 text-sm text-black/90">Share the key concern confidentially.</p>
             </div>
             <div className="rounded-3xl border border-white/20 bg-white/10 p-4 text-white/90">
               <div className="text-2xl font-bold">03</div>
-              <p className="mt-2 text-sm">Receive tailored guidance instantly.</p>
+              <p className="mt-2 text-sm text-black/90">Receive tailored guidance instantly.</p>
             </div>
           </div>
         </div>
